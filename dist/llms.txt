@@ -1,0 +1,30 @@
+# PhysioNOW
+
+> Orthopedic physiotherapy and rehabilitation clinic in Powai, Mumbai, led by Dr. Avdhoot Shimpi (PT), Senior Orthopedic Physiotherapist.
+
+PhysioNOW provides personalized orthopedic physiotherapy and rehabilitation in Powai, Mumbai, with care across post-operative recovery, joint rehabilitation, musculoskeletal concerns, sports injuries, arthritis, and manual therapy.
+
+Dr. Avdhoot Shimpi (PT) is a Senior Orthopedic Physiotherapist with over 5 years of clinical experience and a Bachelor of Physiotherapy (BPTh – Orthopedics) from KEM Hospital & Seth G.S. Medical College, Mumbai.
+
+## Pages
+
+- [Home](https://www.getphysionow.in/): Practice overview, areas of care, and the care approach.
+- [About](https://www.getphysionow.in/about): Profile of Dr. Avdhoot Shimpi (PT), Senior Orthopedic Physiotherapist.
+- [Areas of Care](https://www.getphysionow.in/services): The six areas of physiotherapy care offered.
+- [Contact](https://www.getphysionow.in/contact): Phone, email, clinic address, and directions.
+
+## Areas of care
+
+- [Post-Operative Rehabilitation](https://www.getphysionow.in/services#post-operative-rehabilitation): Targeted recovery protocols following surgery.
+- [Joint Replacement Recovery](https://www.getphysionow.in/services#joint-replacement-recovery): Specialized rehabilitation for knee, hip, and shoulder arthroplasty.
+- [Spine & Musculoskeletal Care](https://www.getphysionow.in/services#spine-musculoskeletal-care): Management for acute and chronic back pain, neck pain, and sciatica.
+- [Sports Injury Rehabilitation](https://www.getphysionow.in/services#sports-injury-rehabilitation): Restoring functional strength and mobility after athletic injury.
+- [Arthritis & Joint Care](https://www.getphysionow.in/services#arthritis-joint-care): Ongoing pain management and joint mobility restoration.
+- [Manual Therapy Techniques](https://www.getphysionow.in/services#manual-therapy-techniques): Hands-on joint and soft tissue mobilization.
+
+## Contact details
+
+- Phone: +91 7304495664
+- Email: reachphysionow@gmail.com
+- Address: Saki Vihar Rd, Saki Vihar, Ansa Industrial Estate, Chandivali, Powai, Mumbai, Maharashtra 400072, India
+- Website: https://www.getphysionow.in
