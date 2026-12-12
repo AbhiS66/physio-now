@@ -1,8 +1,8 @@
 # PhysioNOW
 
-> Orthopedic physiotherapy and rehabilitation clinic in Powai, Mumbai, led by Dr. Avdhoot Shimpi (PT), Senior Orthopedic Physiotherapist.
+> Orthopedic physiotherapy and rehabilitation clinic in Powai and Fort, Mumbai, led by Dr. Avdhoot Shimpi (PT), Senior Orthopedic Physiotherapist.
 
-PhysioNOW provides personalized orthopedic physiotherapy and rehabilitation in Powai, Mumbai, with care across post-operative recovery, joint rehabilitation, musculoskeletal concerns, sports injuries, arthritis, and manual therapy.
+PhysioNOW provides personalized orthopedic physiotherapy and rehabilitation from its Powai and Fort locations in Mumbai, with care across post-operative recovery, joint rehabilitation, musculoskeletal concerns, sports injuries, arthritis, and manual therapy.
 
 Dr. Avdhoot Shimpi (PT) is a Senior Orthopedic Physiotherapist with over 5 years of clinical experience and a Bachelor of Physiotherapy (BPTh – Orthopedics) from KEM Hospital & Seth G.S. Medical College, Mumbai.
 
@@ -11,7 +11,7 @@ Dr. Avdhoot Shimpi (PT) is a Senior Orthopedic Physiotherapist with over 5 years
 - [Home](https://www.getphysionow.in/): Practice overview, areas of care, and the care approach.
 - [About](https://www.getphysionow.in/about): Profile of Dr. Avdhoot Shimpi (PT), Senior Orthopedic Physiotherapist.
 - [Areas of Care](https://www.getphysionow.in/services): The six areas of physiotherapy care offered.
-- [Contact](https://www.getphysionow.in/contact): Phone, email, clinic address, and directions.
+- [Contact](https://www.getphysionow.in/contact): Phone, email, clinic addresses, and directions.
 
 ## Areas of care
 
@@ -26,5 +26,6 @@ Dr. Avdhoot Shimpi (PT) is a Senior Orthopedic Physiotherapist with over 5 years
 
 - Phone: +91 7304495664
 - Email: reachphysionow@gmail.com
-- Address: Saki Vihar Rd, Saki Vihar, Ansa Industrial Estate, Chandivali, Powai, Mumbai, Maharashtra 400072, India
+- Address (Powai): Saki Vihar Rd, Saki Vihar, Ansa Industrial Estate, Chandivali, Powai, Mumbai, Maharashtra 400072, India
+- Address (Fort): W.H Marg, opp. Kotak Bank, Fort, Mumbai, Maharashtra 400001, India
 - Website: https://www.getphysionow.in

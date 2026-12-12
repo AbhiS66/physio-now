@@ -5,14 +5,14 @@ import { practice } from '../../../data/practice'
 export function Hero() {
   return <section className="hero page-container">
     <div className="hero__copy">
-      <p className="eyebrow"><span className="eyebrow__dot" />PHYSIOTHERAPY &amp; REHABILITATION <span className="eyebrow__divider">·</span> POWAI</p>
+      <p className="eyebrow"><span className="eyebrow__dot" />PHYSIOTHERAPY &amp; REHABILITATION <span className="eyebrow__divider">·</span> MUMBAI</p>
       <h1>Move better.<br /><em>Recover with confidence.</em></h1>
       <p className="hero__intro">Personalized orthopedic physiotherapy and rehabilitation focused on restoring mobility, managing musculoskeletal concerns, and supporting safe recovery after surgery or injury.</p>
       <div className="hero__actions">
         <a href={practice.phoneHref} className="button button--primary">Call {practice.phone}<span aria-hidden="true">↗</span></a>
         <Link to="/services" className="button button--text">Explore areas of care <span aria-hidden="true">→</span></Link>
       </div>
-      <p className="hero__location"><span aria-hidden="true">⌖</span>{practice.abbreviatedAddress}</p>
+      <p className="hero__location"><span aria-hidden="true">⌖</span>{practice.locationsSummary}</p>
     </div>
     <div className="hero-art" role="img" aria-label="Abstract artwork inspired by movement and rehabilitation">
       <div className="hero-art__wash" />

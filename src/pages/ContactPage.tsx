@@ -22,8 +22,12 @@ export function ContactPage() {
       </div>
     </section>
     <section className="contact-location section section--soft"><div className="page-container">
-      <div className="location-card"><div className="location-card__copy"><SectionEyebrow>VISIT PHYSIONOW</SectionEyebrow><h2>Find us in<br /><em>Powai, Mumbai.</em></h2><address>{practice.addressLines.map((line, index) => <span key={index}>{line}</span>)}</address><a className="button button--primary" href={practice.directionsUrl} target="_blank" rel="noopener noreferrer">Open in Google Maps <span aria-hidden="true">↗</span></a></div>
-        <iframe className="location-card__map" src={practice.mapEmbedUrl} title={`Google Map showing ${practice.address}`} loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen />
+      <div className="section-heading contact-location__heading"><SectionEyebrow>VISIT PHYSIONOW</SectionEyebrow><h2>Find us in<br /><em>Mumbai.</em></h2></div>
+      <div className="location-cards">
+        {practice.locations.map((location) => <div className="location-card" key={location.id}>
+          <div className="location-card__copy"><SectionEyebrow>{location.label}</SectionEyebrow><h3>{location.label}, Mumbai.</h3><address>{location.addressLines.map((line, index) => <span key={index}>{line}</span>)}</address><a className="button button--primary" href={location.directionsUrl} target="_blank" rel="noopener noreferrer">Open in Google Maps <span aria-hidden="true">↗</span></a></div>
+          <iframe className="location-card__map" src={location.mapEmbedUrl} title={`Google Map showing ${location.address}`} loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen />
+        </div>)}
       </div>
     </div></section>
   </div>

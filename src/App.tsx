@@ -9,10 +9,10 @@ import { NotFoundPage } from './pages/NotFoundPage'
 import { practice } from './data/practice'
 
 const pageMeta: Record<string, { title: string; description: string; path: string }> = {
-  '/': { title: 'PhysioNOW | Physiotherapy & Rehabilitation in Powai, Mumbai', description: 'PhysioNOW provides orthopedic physiotherapy and rehabilitation in Powai, Mumbai, with care across post-operative recovery, joint rehabilitation, musculoskeletal concerns, sports injuries, arthritis and manual therapy.', path: '/' },
-  '/about': { title: 'Dr. Avdhoot Shimpi (PT) | PhysioNOW Powai', description: 'Meet Dr. Avdhoot Shimpi (PT), Senior Orthopedic Physiotherapist at PhysioNOW in Powai, Mumbai.', path: '/about' },
-  '/services': { title: 'Areas of Care | PhysioNOW Physiotherapy Powai', description: 'Explore orthopedic physiotherapy and rehabilitation areas of care at PhysioNOW in Powai, Mumbai.', path: '/services' },
-  '/contact': { title: 'Contact PhysioNOW | Powai, Mumbai', description: 'Contact PhysioNOW by phone or email, or find the clinic in Powai, Mumbai.', path: '/contact' },
+  '/': { title: 'PhysioNOW | Physiotherapy & Rehabilitation in Powai & Fort, Mumbai', description: 'PhysioNOW provides orthopedic physiotherapy and rehabilitation in Powai and Fort, Mumbai, with care across post-operative recovery, joint rehabilitation, musculoskeletal concerns, sports injuries, arthritis and manual therapy.', path: '/' },
+  '/about': { title: 'Dr. Avdhoot Shimpi (PT) | PhysioNOW Mumbai', description: 'Meet Dr. Avdhoot Shimpi (PT), Senior Orthopedic Physiotherapist at PhysioNOW, with locations in Powai and Fort, Mumbai.', path: '/about' },
+  '/services': { title: 'Areas of Care | PhysioNOW Physiotherapy Mumbai', description: 'Explore orthopedic physiotherapy and rehabilitation areas of care at PhysioNOW in Powai and Fort, Mumbai.', path: '/services' },
+  '/contact': { title: 'Contact PhysioNOW | Powai & Fort, Mumbai', description: 'Contact PhysioNOW by phone or email, or find us at our Powai and Fort locations in Mumbai.', path: '/contact' },
 }
 
 function RouteMeta() {
